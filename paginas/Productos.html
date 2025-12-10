@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechPeriféricos - Productos</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="/css/estilos.css">
+    <link rel="stylesheet" href="/css/productos.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="https://cdn-icons-png.flaticon.com/512/1792/1792671.png" alt="TechPeriféricos">
+            <h1>TechPeriféricos</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="/index.html">Inicio</a></li>
+                <li><a href="/paginas/Nosotros.html">Nosotros</a></li>
+                <li><a href="/paginas/Productos.html" class="active">Productos</a></li>
+                <li><a href="/paginas/Registro.html">Registro</a></li>
+                <li><a href="/paginas/Contactenos.html">Contáctenos</a></li>
+            </ul>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <div class="cart-icon">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count">0</span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="products-section">
+            <h1>Nuestros Productos</h1>
+            <p class="intro-text">Descubre nuestra amplia selección de periféricos de alta calidad para computadoras y laptops.</p>
+            
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-category="all">Todos</button>
+                <button class="filter-btn" data-category="teclados">Teclados</button>
+                <button class="filter-btn" data-category="mouse">Mouse</button>
+                <button class="filter-btn" data-category="audifonos">Audífonos</button>
+                <button class="filter-btn" data-category="monitores">Monitores</button>
+            </div>
+            
+            <div class="products-grid">
+                <div class="product-card" data-category="teclados">
+                    <div class="discount-badge">-15%</div>
+                    <img src="https://www.discoazul.com/uploads/media/images/396x396/teclado-krom-kernel-mecanico-rgb-gaming-1.jpg" alt="Teclado mecánico RGB" class="product-image">
+                    <div class="product-info">
+                        <h3>Teclado Mecánico RGB Gaming</h3>
+                        <p class="product-description">Teclado mecánico con switches Red, retroiluminación RGB personalizable, reposamuñecas ergonómico.</p>
+                        <div class="price-container">
+                            <p class="original-price">S/105.99</p>
+                            <p class="product-price">S/89.99</p>
+                        </div>
+                        <button class="add-to-cart">Añadir al Carrito</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-category="mouse">
+                    <img src="https://phantom.pe/media/catalog/product/cache/c58c05327f55128aefac5642661cf3d1/6/4/6440334_sd.jpg" alt="Mouse gaming" class="product-image">
+                    <div class="product-info">
+                        <h3>Mouse Gaming Pro X</h3>
+                        <p class="product-description">Sensor óptico de 16,000 DPI, 8 botones programables, diseño ergonómico para diestros.</p>
+                        <p class="product-price">S/59.99</p>
+                        <button class="add-to-cart">Añadir al Carrito</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-category="audifonos">
+                    <div class="discount-badge">-20%</div>
+                    <img src="https://promart.vteximg.com.br/arquivos/ids/4558272-1000-1000/imageUrl_1.jpg?v=637811673717000000" alt="Audífonos inalámbricos" class="product-image">
+                    <div class="product-info">
+                        <h3>Audífonos Inalámbricos Premium</h3>
+                        <p class="product-description">Cancelación de ruido activa, 30 horas de batería, micrófono incorporado, Bluetooth 5.0.</p>
+                        <div class="price-container">
+                            <p class="original-price">S/159.99</p>
+                            <p class="product-price">S/129.99</p>
+                        </div>
+                        <button class="add-to-cart">Añadir al Carrito</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-category="monitores">
+                    <img src="https://www.lg.com/content/dam/channel/wcms/pe/images/monitores/27gr93u-b_awf_espr_pe_c/gallery/dz-1.jpg/_jcr_content/renditions/thum-1600x1062.jpeg" alt="Monitor gaming" class="product-image">
+                    <div class="product-info">
+                        <h3>Monitor Gaming 27" 144Hz</h3>
+                        <p class="product-description">Resolución QHD 2560x1440, tiempo de respuesta 1ms, FreeSync Premium, HDR400.</p>
+                        <p class="product-price">S/299.99</p>
+                        <button class="add-to-cart">Añadir al Carrito</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-category="teclados">
+                    <img src="https://oechsle.vteximg.com.br/arquivos/ids/19328143-1000-1000/image-8b0e46596dbd4ae4aee8f7bc6a1f186a.jpg?v=638657553451330000" alt="Teclado inalámbrico" class="product-image">
+                    <div class="product-info">
+                        <h3>Teclado Inalámbrico Slim</h3>
+                        <p class="product-description">Diseño ultra delgado, conexión Bluetooth y USB, teclas silenciosas, batería de larga duración.</p>
+                        <p class="product-price">S/49.99</p>
+                        <button class="add-to-cart">Añadir al Carrito</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-category="mouse">
+                    <div class="discount-badge">-25%</div>
+                    <img src="https://oechsle.vteximg.com.br/arquivos/ids/15485642-1000-1000/image-0.jpg?v=638279782537600000" alt="Mouse inalámbrico" class="product-image">
+                    <div class="product-info">
+                        <h3>Mouse Inalámbrico Ergonómico</h3>
+                        <p class="product-description">Diseño vertical para prevenir el síndrome del túnel carpiano, 6 botones programables.</p>
+                        <div class="price-container">
+                            <p class="original-price">S/79.99</p>
+                            <p class="product-price">S/59.99</p>
+                        </div>
+                        <button class="add-to-cart">Añadir al Carrito</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-category="audifonos">
+                    <img src="https://promart.vteximg.com.br/arquivos/ids/7694445-1000-1000/imageUrl_1.jpg?v=638369716796970000" alt="Audífonos gaming" class="product-image">
+                    <div class="product-info">
+                        <h3>Audífonos Gaming 7.1</h3>
+                        <p class="product-description">Sonido envolvente 7.1, micrófono retráctil con cancelación de ruido, iluminación RGB.</p>
+                        <p class="product-price">S/79.99</p>
+                        <button class="add-to-cart">Añadir al Carrito</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-category="monitores">
+                    <img src="https://d2ln05ulrd319s.cloudfront.net/wp-content/uploads/2024/10/32MR50C-B_0-600x462.webp" alt="Monitor curvo" class="product-image">
+                    <div class="product-info">
+                        <h3>Monitor Curvo 32" Full HD</h3>
+                        <p class="product-description">Panel VA, 165Hz, 1ms, FreeSync Premium Pro, curvatura 1500R, HDR10.</p>
+                        <p class="product-price">S/349.99</p>
+                        <button class="add-to-cart">Añadir al Carrito</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-column">
+                <h3>Horario</h3>
+                <p>Lunes a Viernes: 9am - 7pm</p>
+                <p>Sábados: 10am - 3pm</p>
+            </div>
+            <div class="footer-column">
+                <h3>Contacto</h3>
+                <p>info@techperifericos.com</p>
+                <p>Tel: 987654321</p>
+            </div>
+            <div class="footer-column">
+                <h3>Síguenos</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2023 TechPeriféricos. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="/js/script.js"></script>
+    <script src="/js/Productos.js"></script>
+</body>
+</html>
